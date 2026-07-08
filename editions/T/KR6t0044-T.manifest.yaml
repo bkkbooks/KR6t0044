@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0044/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0044/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0044_001-T.yaml, hash: 'sha256:d56b28ab2e453226ad3dd00f80038fe783d8c85a08579ba6dbc12e1c5ed0665f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0044_001-T.markers.yaml, hash: 'sha256:dd060d2f2ed16ac6a08810482bfa9ce690c009e9a77b6b335dc92f29bda1d11c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5765
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0044_T_001-0001a03.h.1
+    span:
+    - body
+    - 0
+    - 5765
+  label: 戒律傳來記上卷并序
+  type: section
+  level: 2
+metadata:
+  title: 戒律傳來記
+  identifiers:
+    krp: KR6t0044
+    canon: T
+    vol: '74'
+    'no': '2347'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0044.xml
+  edition:
+    short: T
+hash: sha256:71d4d9554407553eb997e6f24b9666c00fa104b973662ebbfd358b0c3e10c5f1
